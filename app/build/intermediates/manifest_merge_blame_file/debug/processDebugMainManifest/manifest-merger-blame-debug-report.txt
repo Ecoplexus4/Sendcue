@@ -1,0 +1,231 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sendcue.scheduler"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+11-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:4:5-79
+11-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:4:22-76
+12    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+12-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:5:5-74
+12-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:5:22-71
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:6:5-81
+13-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.WAKE_LOCK" />
+14-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:7:5-68
+14-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:7:22-65
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:8:5-77
+15-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+16-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:9:5-95
+16-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:9:22-92
+17
+18    <!-- Android 11+ package visibility so SendCue can launch WhatsApp directly -->
+19    <queries>
+19-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:12:5-15:15
+20        <package android:name="com.whatsapp" />
+20-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:13:9-48
+20-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:13:18-45
+21        <package android:name="com.whatsapp.w4b" />
+21-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:14:9-52
+21-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:14:18-49
+22    </queries>
+23
+24    <permission
+24-->[androidx.core:core:1.15.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fa878627c27074b90ee4432ac9a17c8a\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+25        android:name="com.sendcue.scheduler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.15.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fa878627c27074b90ee4432ac9a17c8a\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.15.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fa878627c27074b90ee4432ac9a17c8a\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.sendcue.scheduler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.15.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fa878627c27074b90ee4432ac9a17c8a\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.15.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fa878627c27074b90ee4432ac9a17c8a\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:17:5-72:19
+31        android:allowBackup="true"
+31-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:18:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.15.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fa878627c27074b90ee4432ac9a17c8a\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+33        android:debuggable="true"
+34        android:extractNativeLibs="false"
+35        android:label="@string/app_name"
+35-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:19:9-41
+36        android:supportsRtl="true"
+36-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:20:9-35
+37        android:theme="@style/Theme.SendCue" >
+37-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:21:9-45
+38        <activity
+38-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:23:9-31:20
+39            android:name="com.sendcue.scheduler.MainActivity"
+39-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:24:13-41
+40            android:exported="true"
+40-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:25:13-36
+41            android:windowSoftInputMode="adjustResize" >
+41-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:26:13-55
+42            <intent-filter>
+42-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:27:13-30:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:28:17-69
+43-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:28:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:29:17-77
+45-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:29:27-74
+46            </intent-filter>
+47        </activity>
+48
+49        <!-- Exact alarm trigger -->
+50        <receiver
+50-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:34:9-36:40
+51            android:name="com.sendcue.scheduler.DispatchReceiver"
+51-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:35:13-45
+52            android:exported="false" />
+52-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:36:13-37
+53
+54        <!-- Re-arm alarms after device reboot or time change -->
+55        <receiver
+55-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:39:9-47:20
+56            android:name="com.sendcue.scheduler.BootReceiver"
+56-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:40:13-41
+57            android:exported="true" >
+57-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:41:13-36
+58            <intent-filter>
+58-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:42:13-46:29
+59                <action android:name="android.intent.action.BOOT_COMPLETED" />
+59-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:43:17-79
+59-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:43:25-76
+60                <action android:name="android.intent.action.TIME_SET" />
+60-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:44:17-73
+60-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:44:25-70
+61                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+61-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:45:17-81
+61-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:45:25-78
+62            </intent-filter>
+63        </receiver>
+64
+65        <!-- Grants temporary read permission to scheduled document attachments -->
+66        <provider
+67            android:name="androidx.core.content.FileProvider"
+67-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:51:13-62
+68            android:authorities="com.sendcue.scheduler.fileprovider"
+68-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:52:13-64
+69            android:exported="false"
+69-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:53:13-37
+70            android:grantUriPermissions="true" >
+70-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:54:13-47
+71            <meta-data
+71-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:55:13-57:54
+72                android:name="android.support.FILE_PROVIDER_PATHS"
+72-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:56:17-67
+73                android:resource="@xml/file_paths" />
+73-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:57:17-51
+74        </provider>
+75
+76        <!-- Automates group selection and optional Send button tap inside WhatsApp -->
+77        <service
+77-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:61:9-71:19
+78            android:name="com.sendcue.scheduler.WhatsAppAccessibilityService"
+78-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:62:13-57
+79            android:exported="true"
+79-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:63:13-36
+80            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+80-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:64:13-79
+81            <intent-filter>
+81-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:65:13-67:29
+82                <action android:name="android.accessibilityservice.AccessibilityService" />
+82-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:66:17-92
+82-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:66:25-89
+83            </intent-filter>
+84
+85            <meta-data
+85-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:68:13-70:72
+86                android:name="android.accessibilityservice"
+86-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:69:17-60
+87                android:resource="@xml/accessibility_service_config" />
+87-->C:\Users\test\Downloads\Android Studio\SendCue-Android-Project(1)\SendCue-Android-Project\app\src\main\AndroidManifest.xml:70:17-69
+88        </service>
+89
+90        <activity
+90-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\test\.gradle\caches\9.6.0\transforms\841113ea5e99af2dbdc8d0c6c52ea307\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+91            android:name="androidx.compose.ui.tooling.PreviewActivity"
+91-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\test\.gradle\caches\9.6.0\transforms\841113ea5e99af2dbdc8d0c6c52ea307\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+92            android:exported="true" />
+92-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\test\.gradle\caches\9.6.0\transforms\841113ea5e99af2dbdc8d0c6c52ea307\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+93
+94        <provider
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+95            android:name="androidx.startup.InitializationProvider"
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+96            android:authorities="com.sendcue.scheduler.androidx-startup"
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+97            android:exported="false" >
+97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+98            <meta-data
+98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+99-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+100                android:value="androidx.startup" />
+100-->[androidx.emoji2:emoji2:1.3.0] C:\Users\test\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+101            <meta-data
+101-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\test\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+102                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+102-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\test\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+103                android:value="androidx.startup" />
+103-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\test\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+104            <meta-data
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+105                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+106                android:value="androidx.startup" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+107        </provider>
+108
+109        <receiver
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+110            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+111            android:directBootAware="false"
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+112            android:enabled="true"
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+113            android:exported="true"
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+114            android:permission="android.permission.DUMP" >
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+116                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+119                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+122                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+125                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\test\.gradle\caches\9.6.0\transforms\6c1d2a10e3384c5ab90840d6081e7949\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+126            </intent-filter>
+127        </receiver>
+128    </application>
+129
+130</manifest>

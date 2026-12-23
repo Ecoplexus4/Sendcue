@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-21T22:02:13.948Z",
+  "schedules": [
+    {
+      "id": "sch_biweekly_ops",
+      "title": "Biweekly Shift & Safety Briefing",
+      "status": "active",
+      "whatsappPackage": "com.whatsapp",
+      "autoSend": true,
+      "delayBetweenGroupsSec": 5,
+      "message": "Good morning team — please review the updated roster and site safety checklist before the morning briefing. Reply here once confirmed.",
+      "recurrence": {
+        "type": "biweekly",
+        "startDate": "2026-12-23",
+        "time": "09:00"
+      },
+      "nextRunAt": "2026-12-23T08:00:00.000Z",
+      "groups": [
+        {
+          "id": "grp_ops_leads",
+          "type": "group",
+          "displayName": "Operations Leads",
+          "phoneNumber": null,
+          "inviteLink": null
+        },
+        {
+          "id": "grp_project_alpha",
+          "type": "group",
+          "displayName": "Field Engineering Updates",
+          "phoneNumber": null,
+          "inviteLink": null
+        }
+      ],
+      "recipients": [
+        {
+          "id": "grp_ops_leads",
+          "type": "group",
+          "displayName": "Operations Leads",
+          "phoneNumber": null,
+          "inviteLink": null
+        },
+        {
+          "id": "grp_project_alpha",
+          "type": "group",
+          "displayName": "Field Engineering Updates",
+          "phoneNumber": null,
+          "inviteLink": null
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "sch_monthly_finance",
+      "title": "Monthly Accounts Reconciliation",
+      "status": "active",
+      "whatsappPackage": "com.whatsapp",
+      "autoSend": false,
+      "delayBetweenGroupsSec": 4,
+      "message": "Hello everyone, attached is this month’s reconciliation summary for review ahead of Friday’s sign-off. Please flag any discrepancies by 4 PM.",
+      "recurrence": {
+        "type": "monthly",
+        "startDate": "2026-12-28",
+        "time": "08:30"
+      },
+      "nextRunAt": "2026-12-28T07:30:00.000Z",
+      "groups": [
+        {
+          "id": "grp_finance_committee",
+          "type": "group",
+          "displayName": "Finance Committee",
+          "phoneNumber": null,
+          "inviteLink": null
+        }
+      ],
+      "recipients": [
+        {
+          "id": "grp_finance_committee",
+          "type": "group",
+          "displayName": "Finance Committee",
+          "phoneNumber": null,
+          "inviteLink": null
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": "sch_milestone_reminders",
+      "title": "Custom Date Project Check-in",
+      "status": "paused",
+      "whatsappPackage": "com.whatsapp",
+      "autoSend": true,
+      "delayBetweenGroupsSec": 4,
+      "message": "Quick reminder: today is a scheduled milestone checkpoint. Please share your status note and any open blockers in this group.",
+      "recurrence": {
+        "type": "custom_dates",
+        "startDate": "2026-12-25",
+        "time": "17:00",
+        "customDates": [
+          "2026-12-25",
+          "2027-01-01",
+          "2027-01-15"
+        ]
+      },
+      "nextRunAt": "2026-12-25T16:00:00.000Z",
+      "groups": [
+        {
+          "id": "grp_project_alpha",
+          "type": "group",
+          "displayName": "Field Engineering Updates",
+          "phoneNumber": null,
+          "inviteLink": null
+        }
+      ],
+      "recipients": [
+        {
+          "id": "grp_project_alpha",
+          "type": "group",
+          "displayName": "Field Engineering Updates",
+          "phoneNumber": null,
+          "inviteLink": null
+        }
+      ],
+      "attachments": []
+    }
+  ]
+}

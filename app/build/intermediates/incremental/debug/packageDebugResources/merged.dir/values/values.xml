@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">
+        Allows SendCue to locate your selected WhatsApp group chats and optionally tap Send at your scheduled date and time.
+    </string>
+    <string name="app_name">SendCue</string>
+    <style name="Theme.SendCue" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
